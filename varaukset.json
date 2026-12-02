@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-02T09:20:44+02:00",
+  "updatedAt": "2026-12-02T09:25:21+02:00",
   "rooms": [
     {
       "name": "Kaiku",
       "bookings": [],
-      "error": null
+      "error": "HTTP 502"
     },
     {
       "name": "Tyyni",
@@ -25,7 +25,7 @@
     {
       "name": "Aava",
       "bookings": [],
-      "error": null
+      "error": "HTTP 502"
     }
   ]
 }
