@@ -1,9 +1,15 @@
 {
-  "updatedAt": "2026-12-03T08:05:24+02:00",
+  "updatedAt": "2026-12-03T08:10:33+02:00",
   "rooms": [
     {
       "name": "Kaiku",
-      "bookings": [],
+      "bookings": [
+        {
+          "start": "2026-12-03T09:00:00+02:00",
+          "end": "2026-12-03T11:00:00+02:00",
+          "organizerInitials": "JH"
+        }
+      ],
       "error": null
     },
     {
