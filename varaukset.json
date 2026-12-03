@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T13:50:34+02:00",
+  "updatedAt": "2026-12-03T13:55:36+02:00",
   "rooms": [
     {
       "name": "Kaiku",
@@ -14,7 +14,13 @@
     },
     {
       "name": "Tyyni",
-      "bookings": [],
+      "bookings": [
+        {
+          "start": "2026-12-03T14:00:00+02:00",
+          "end": "2026-12-03T15:00:00+02:00",
+          "organizerInitials": "VA"
+        }
+      ],
       "error": null
     },
     {
