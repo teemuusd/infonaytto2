@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:05:25+02:00",
+  "updatedAt": "2026-12-21T06:10:28+02:00",
   "rooms": [
     {
       "name": "Kaiku",
@@ -18,8 +18,19 @@
     },
     {
       "name": "Aava",
-      "bookings": [],
-      "error": "HTTP 502"
+      "bookings": [
+        {
+          "start": "2026-12-21T09:00:00+02:00",
+          "end": "2026-12-21T11:00:00+02:00",
+          "organizerInitials": "LJ"
+        },
+        {
+          "start": "2026-12-21T12:50:00+02:00",
+          "end": "2026-12-21T14:00:00+02:00",
+          "organizerInitials": "LJ"
+        }
+      ],
+      "error": null
     }
   ]
 }
